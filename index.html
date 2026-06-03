@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivian Transportes e Turismo | Movendo pessoas, conectando destinos</title>
+    <!-- Tailwind CSS para base moderna -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para os ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Vinculação do Ficheiro CSS Externo Separado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo baseado na identidade visual -->
+            <div class="flex flex-col brand-logo">
+                <span class="text-3xl font-bold text-vivian-blue tracking-tight italic">Vivian</span>
+                <span
+                    class="text-xs font-bold tracking-widest bg-vivian-blue text-white px-1 py-0.5 uppercase">Transportes
+                    e Turismo</span>
+            </div>
+
+            <!-- Menu de Navegação (Desktop) -->
+            <nav class="hidden md:flex space-x-8 font-semibold text-gray-600">
+                <a href="servico.html" class="hover:text-vivian-blue transition">Serviços</a>
+                <a href="frota.html" class="hover:text-vivian-blue transition">Nossa Frota</a>
+                <a href="contato.html" class="hover:text-vivian-blue transition">Contato</a>
+            </nav>
+
+            <!-- Botão de Ação Rápida -->
+            <a href="contato.html"
+                class="bg-vivian-red hover-vivian-red text-white font-bold px-6 py-2.5 rounded-full shadow-md transition transform hover:scale-105 hidden sm:block">
+                Orçamento Grátis
+            </a>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative bg-vivian-blue text-white overflow-hidden diagonal-clip pb-20 md:pb-32">
+        <!-- Imagem de Fundo Opaca -->
+        <div class="absolute inset-0 opacity-20 mix-blend-overlay">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1200"
+                alt="Ônibus de Turismo" class="w-full h-full object-cover">
+        </div>
+
+        <div
+            class="container mx-auto px-4 pt-16 pb-12 relative z-10 flex flex-col md:flex-row items-center justify-between">
+            <!-- Textos Principais -->
+            <div class="md:w-1/2 mb-10 md:mb-0 space-y-6 text-center md:text-left">
+                <div class="w-24 h-1 bg-vivian-red mx-auto md:mx-0"></div>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    Movendo <span class="text-underline decoration-vivian-red">pessoas</span>.<br>
+                    Conectando <span class="text-gray-300">destinos</span>.
+                </h1>
+                <p class="text-lg text-gray-200 max-w-md mx-auto md:mx-0">
+                    Sua viagem com o máximo de segurança, conforto e pontualidade que você e sua empresa merecem.
+                </p>
+                <div class="pt-4">
+                    <a href="#contato"
+                        class="bg-white text-vivian-blue hover:bg-gray-100 font-bold px-8 py-3.5 rounded-full shadow-lg text-lg transition inline-block">
+                        Fale com um Especialista
+                    </a>
+                </div>
+            </div>
+
+            <!-- Imagem em Destaque da Frota -->
+            <div class="md:w-1/2 px-4">
+                <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&q=80&w=800"
+                    alt="Frota Vivian" class="rounded-2xl shadow-2xl border-4 border-white transform md:rotate-2">
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 -mt-12 md:-mt-20 relative z-20 mb-20">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card Segurança -->
+        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-vivian-blue flex items-start space-x-4">
+            <div class="text-vivian-blue text-3xl"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+                <h3 class="font-bold text-xl uppercase tracking-wider mb-2 text-vivian-blue">Segurança</h3>
+                <p class="text-gray-600 text-sm">Em cada trajeto, motoristas experientes e veículos rigorosamente revisados.</p>
+            </div>
+        </div>
+        <!-- Card Conforto -->
+        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-vivian-red flex items-start space-x-4">
+            <div class="text-vivian-red text-3xl"><i class="fa-solid fa-users"></i></div>
+            <div>
+                <h3 class="font-bold text-xl uppercase tracking-wider mb-2 text-vivian-red">Conforto</h3>
+                <p class="text-gray-600 text-sm">Poltronas reclináveis, ambiente climatizado e suavidade premium na estrada.</p>
+            </div>
+        </div>
+        <!-- Card Experiência -->
+        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-vivian-blue flex items-start space-x-4">
+            <div class="text-vivian-blue text-3xl"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+                <h3 class="font-bold text-xl uppercase tracking-wider mb-2 text-vivian-blue">Experiência</h3>
+                <p class="text-gray-600 text-sm">Know-how completo no planejamento de rotas turísticas e fretamentos corporativos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- AS SEÇÕES DO SITE ENTRAN ABAIXO -->
+    <!-- [Inserir Seção 1: Header] -->
+    <!-- [Inserir Seção 2: Hero Banner] -->
+    <!-- [Inserir Seção 3: Pilares] -->
+    <!-- [Inserir Seção 4: Serviços] -->
+    <!-- [Inserir Seção 5: Frota] -->
+    <!-- [Inserir Seção 6: Contacto] -->
+    <!-- [Inserir Seção 7: Rodapé] -->
+    <!-- [Inserir Seção 8: Botão WhatsApp] -->
+
+</body>
+
+</html>

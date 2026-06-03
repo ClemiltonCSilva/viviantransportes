@@ -1,0 +1,88 @@
+/* ----------------------------------------------------------------------
+   VIVIAN TRANSPORTES E TURISMO - ESTILOS ADICIONAIS E CUSTOMIZAÇÃO
+   ---------------------------------------------------------------------- */
+
+/* Configuração da Tipografia base e rolagem fluida */
+body {
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Cores de Identidade da Marca (Baseadas na Imagem Corporativa) */
+.bg-vivian-blue { 
+    background-color: #0d3b85 !important; 
+}
+.text-vivian-blue { 
+    color: #0d3b85 !important; 
+}
+.border-vivian-blue { 
+    border-color: #0d3b85 !important; 
+}
+
+.bg-vivian-red { 
+    background-color: #e31b23 !important; 
+}
+.text-vivian-red { 
+    color: #e31b23 !important; 
+}
+.hover-vivian-red:hover { 
+    background-color: #b51218 !important; 
+}
+
+/* Efeito de Corte Diagonal Dinâmico inspirado nos grafismos da marca */
+.diagonal-clip {
+    clip-path: polygon(0 0, 100% 0, 100% 92%, 0% 100%);
+}
+
+@media (max-width: 768px) {
+    .diagonal-clip {
+        clip-path: polygon(0 0, 100% 0, 100% 96%, 0% 100%);
+    }
+}
+
+/* Botão Flutuante Customizado do WhatsApp Comercial */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background-color: #25d366;
+    color: #ffffff;
+    font-size: 30px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+    z-index: 9999;
+    animation: pulseBounce 2s infinite;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128c7e;
+    transform: scale(1.1) translateY(-3px);
+}
+
+/* Animação de atenção (Pulse/Bounce) para conversão no WhatsApp */
+@keyframes pulseBounce {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+    }
+    50% {
+        transform: translateY(-8px);
+        box-shadow: 0px 15px 30px rgba(37, 211, 102, 0.5);
+    }
+}
+
+/* Estilização fina com efeitos de foco para os inputs do Formulário */
+input, textarea {
+    transition: all 0.2s ease-in-out;
+}
+input:focus, textarea:focus {
+    border-color: #0d3b85 !important;
+    box-shadow: 0 0 0 3px rgba(13, 59, 133, 0.15) !important;
+}
+
